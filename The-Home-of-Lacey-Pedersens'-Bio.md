@@ -12,4 +12,6 @@ The relationship between Lacey and her Step-dad, Bryan is depicted within her ta
 
 Lacey battled with many troubles outside of her collections of writings, tattles, poems, prayers and letters to her husband. She suffered from early traumatic experiences, and her life was lived out at a troubled youth up until the moment Lacey became a soon to be mother. This is where the real magic begins to brew in her life, which is masked until later in her life-stories as an omen or curse; up until god begins to slowly unvail himself for who he had to conquere to become re-born as the man Lacey married back in 2011.
 
-No bounds hold the love, nor do any anchors weighted to the bottom of the ocean over which the seas took gods' first physical form; whom was a highly lethal U.S. Marine who became P.O.W.M.I.A.A.W.O.L.
+No bounds hold the love, nor do any anchors weighted to the bottom of the ocean over which the seas took gods' first physical form; whom was a highly lethal U.S. Marine who became P.O.W.M.I.A.A.W.O.L. for the loss of his one true love, goddess, became unbarable to Gary as he suffered from severe heart-break despite his honorable discharge, he couldn't sit and wait for Lacey to return home on the other side as he watched his love dying before his metaphysical eyes, Gary took up the armor of Laces' stepfather one day.
+
+The change was difficult, more than a miracle, he fought his wounded warrior for controls of their future. The tales of this lucid dream, is Lacey's current daily reality. Lacey had taken on her own pathways
